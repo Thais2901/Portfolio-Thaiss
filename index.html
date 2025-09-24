@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thais Souza - Portfólio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Poppins', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .gradient-card { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { transform: translateY(-8px); box-shadow: 0 25px 50px rgba(0,0,0,0.15); }
+        .skill-progress { transition: width 1.5s ease-in-out; }
+        .animate-bounce-slow { animation: bounce 2s infinite; }
+        .text-gradient { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+        .float-animation { animation: float 3s ease-in-out infinite; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-10"></div>
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <div class="w-40 h-40 bg-white rounded-full mx-auto mb-8 flex items-center justify-center shadow-2xl float-animation">
+                <i class="fas fa-code text-7xl text-purple-600"></i>
+            </div>
+            <h1 class="text-6xl font-bold mb-4">Thais Souza</h1>
+            <p class="text-2xl mb-6 opacity-90">Futura Desenvolvedora de Sistemas</p>
+            <p class="text-lg max-w-3xl mx-auto opacity-85 leading-relaxed">
+                Estudante apaixonada por tecnologia, em formação em Análise e Desenvolvimento de Sistemas. 
+                Determinada a construir uma carreira sólida na área de desenvolvimento.
+            </p>
+            <div class="mt-10 flex justify-center space-x-6">
+                <button onclick="scrollToSection('sobre')" class="bg-white text-purple-600 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition duration-300 shadow-lg">
+                    <i class="fas fa-user mr-2"></i>Conheça-me
+                </button>
+                <button onclick="scrollToSection('contato')" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-purple-600 transition duration-300">
+                    <i class="fas fa-envelope mr-2"></i>Contato
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navegação -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-center space-x-10 py-5">
+                <button onclick="scrollToSection('sobre')" class="text-gray-700 hover:text-purple-600 font-medium transition duration-300 flex items-center">
+                    <i class="fas fa-user mr-2"></i>Sobre
+                </button>
+                <button onclick="scrollToSection('formacao')" class="text-gray-700 hover:text-purple-600 font-medium transition duration-300 flex items-center">
+                    <i class="fas fa-graduation-cap mr-2"></i>Formação
+                </button>
+                <button onclick="scrollToSection('habilidades')" class="text-gray-700 hover:text-purple-600 font-medium transition duration-300 flex items-center">
+                    <i class="fas fa-cogs mr-2"></i>Habilidades
+                </button>
+                <button onclick="scrollToSection('projetos')" class="text-gray-700 hover:text-purple-600 font-medium transition duration-300 flex items-center">
+                    <i class="fas fa-laptop-code mr-2"></i>Projetos
+                </button>
+                <button onclick="scrollToSection('contato')" class="text-gray-700 hover:text-purple-600 font-medium transition duration-300 flex items-center">
+                    <i class="fas fa-envelope mr-2"></i>Contato
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sobre -->
+    <section id="sobre" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto">
+                <h2 class="text-5xl font-bold text-center mb-16 text-gradient">Sobre Mim</h2>
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div class="space-y-8">
+                        <p class="text-xl text-gray-600 leading-relaxed">
+                            Olá! Sou <strong>Thais Souza</strong>, uma estudante dedicada e apaixonada por tecnologia. 
+                            Atualmente cursando Análise e Desenvolvimento de Sistemas, estou construindo uma base sólida 
+                            para minha futura carreira como desenvolvedora.
+                        </p>
+                        <p class="text-xl text-gray-600 leading-relaxed">
+                            Já completei um curso tecnológico para iniciantes na área, onde desenvolvi meus primeiros 
+                            conhecimentos em programação e lógica computacional. Cada dia é uma nova oportunidade de 
+                            aprender e crescer neste universo fascinante da tecnologia.
+                        </p>
+                        <div class="bg-gradient-to-r from-purple-100 to-pink-100 p-8 rounded-2xl">
+                            <h3 class="text-2xl font-bold text-gray-800 mb-4">Minha Jornada</h3>
+                            <p class="text-gray-700 leading-relaxed">
+                                Embora ainda não atue profissionalmente na área, estou focada em absorver o máximo de 
+                                conhecimento possível através dos estudos acadêmicos e projetos pessoais. Meu objetivo 
+                                é me tornar uma desenvolvedora competente e contribuir para projetos inovadores.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="bg-blue-50 p-8 rounded-2xl text-center card-hover">
+                            <i class="fas fa-graduation-cap text-4xl text-blue-600 mb-4"></i>
+                            <h4 class="font-bold text-gray-800 text-lg">Estudante ADS</h4>
+                            <p class="text-gray-600 text-sm mt-2">Em formação</p>
+                        </div>
+                        <div class="bg-green-50 p-8 rounded-2xl text-center card-hover">
+                            <i class="fas fa-certificate text-4xl text-green-600 mb-4"></i>
+                            <h4 class="font-bold text-gray-800 text-lg">Curso Técnico</h4>
+                            <p class="text-gray-600 text-sm mt-2">Concluído</p>
+                        </div>
+                        <div class="bg-purple-50 p-8 rounded-2xl text-center card-hover">
+                            <i class="fas fa-rocket text-4xl text-purple-600 mb-4"></i>
+                            <h4 class="font-bold text-gray-800 text-lg">Iniciante</h4>
+                            <p class="text-gray-600 text-sm mt-2">Determinada</p>
+                        </div>
+                        <div class="bg-pink-50 p-8 rounded-2xl text-center card-hover">
+                            <i class="fas fa-heart text-4xl text-pink-600 mb-4"></i>
+                            <h4 class="font-bold text-gray-800 text-lg">Apaixonada</h4>
+                            <p class="text-gray-600 text-sm mt-2">Por tecnologia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formação -->
+    <section id="formacao" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 text-gradient">Formação Acadêmica</h2>
+            <div class="max-w-5xl mx-auto space-y-8">
+                <!-- Curso Atual -->
+                <div class="bg-white rounded-3xl shadow-xl p-10 card-hover">
+                    <div class="flex items-center mb-8">
+                        <div class="w-20 h-20 gradient-bg rounded-full flex items-center justify-center mr-8">
+                            <i class="fas fa-university text-3xl text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-gray-800">Análise e Desenvolvimento de Sistemas</h3>
+                            <p class="text-xl text-gray-600">Tecnólogo • Em andamento</p>
+                            <div class="flex items-center mt-2">
+                                <i class="fas fa-calendar-alt text-purple-600 mr-2"></i>
+                                <span class="text-gray-500">Previsão de conclusão: 2025</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-lg text-gray-700 leading-relaxed mb-8">
+                        Curso superior focado no desenvolvimento de soluções tecnológicas inovadoras. Abrange desde 
+                        fundamentos de programação até gestão de projetos, preparando profissionais completos para 
+                        o mercado de tecnologia.
+                    </p>
+                    <div class="grid md:grid-cols-4 gap-6">
+                        <div class="bg-blue-50 p-6 rounded-xl text-center">
+                            <i class="fas fa-code text-2xl text-blue-600 mb-3"></i>
+                            <p class="font-semibold text-gray-800">Programação</p>
+                        </div>
+                        <div class="bg-green-50 p-6 rounded-xl text-center">
+                            <i class="fas fa-database text-2xl text-green-600 mb-3"></i>
+                            <p class="font-semibold text-gray-800">Banco de Dados</p>
+                        </div>
+                        <div class="bg-purple-50 p-6 rounded-xl text-center">
+                            <i class="fas fa-project-diagram text-2xl text-purple-600 mb-3"></i>
+                            <p class="font-semibold text-gray-800">Análise de Sistemas</p>
+                        </div>
+                        <div class="bg-orange-50 p-6 rounded-xl text-center">
+                            <i class="fas fa-users-cog text-2xl text-orange-600 mb-3"></i>
+                            <p class="font-semibold text-gray-800">Gestão de Projetos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Curso Técnico -->
+                <div class="bg-white rounded-3xl shadow-xl p-10 card-hover">
+                    <div class="flex items-center mb-8">
+                        <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center mr-8">
+                            <i class="fas fa-certificate text-3xl text-white"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-gray-800">Curso Tecnológico para Iniciantes</h3>
+                            <p class="text-xl text-gray-600">Formação Técnica • Concluído</p>
+                            <div class="flex items-center mt-2">
+                                <i class="fas fa-check-circle text-green-600 mr-2"></i>
+                                <span class="text-gray-500">Certificado obtido</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-lg text-gray-700 leading-relaxed mb-8">
+                        Primeiro contato formal com o mundo da tecnologia. Curso abrangente que proporcionou 
+                        conhecimentos fundamentais em lógica de programação, conceitos básicos de desenvolvimento 
+                        e introdução às principais tecnologias do mercado.
+                    </p>
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="bg-gray-50 p-6 rounded-xl text-center">
+                            <i class="fas fa-brain text-2xl text-indigo-600 mb-3"></i>
+                            <p class="font-semibold text-gray-800">Lógica de Programação</p>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-xl text-center">
+                            <i class="fas fa-laptop-code text-2xl text-teal-600 mb-3"></i>
+                            <p class="font-semibold text-gray-800">Fundamentos de TI</p>
+                        </div>
+                        <div class="bg-gray-50 p-6 rounded-xl text-center">
+                            <i class="fas fa-tools text-2xl text-red-600 mb-3"></i>
+                            <p class="font-semibold text-gray-800">Ferramentas Básicas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 text-gradient">Habilidades em Desenvolvimento</h2>
+            <div class="max-w-6xl mx-auto">
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <!-- Habilidades Técnicas -->
+                    <div class="bg-gradient-to-br from-blue-50 to-purple-50 rounded-3xl shadow-xl p-10">
+                        <h3 class="text-3xl font-bold text-gray-800 mb-8 flex items-center">
+                            <i class="fas fa-code text-blue-600 mr-4"></i>
+                            Conhecimentos Técnicos
+                        </h3>
+                        <div class="space-y-8">
+                            <div>
+                                <div class="flex justify-between mb-3">
+                                    <span class="font-semibold text-gray-700 text-lg">Lógica de Programação</span>
+                                    <span class="text-blue-600 font-bold">75%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-4">
+                                    <div class="bg-blue-600 h-4 rounded-full skill-progress" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-3">
+                                    <span class="font-semibold text-gray-700 text-lg">Fundamentos de Programação</span>
+                                    <span class="text-green-600 font-bold">65%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-4">
+                                    <div class="bg-green-600 h-4 rounded-full skill-progress" style="width: 65%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-3">
+                                    <span class="font-semibold text-gray-700 text-lg">Conceitos de Banco de Dados</span>
+                                    <span class="text-purple-600 font-bold">55%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-4">
+                                    <div class="bg-purple-600 h-4 rounded-full skill-progress" style="width: 55%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-3">
+                                    <span class="font-semibold text-gray-700 text-lg">Análise de Sistemas</span>
+                                    <span class="text-pink-600 font-bold">60%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-4">
+                                    <div class="bg-pink-600 h-4 rounded-full skill-progress" style="width: 60%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="bg-gradient-to-br from-pink-50 to-orange-50 rounded-3xl shadow-xl p-10">
+                        <h3 class="text-3xl font-bold text-gray-800 mb-8 flex items-center">
+                            <i class="fas fa-heart text-pink-600 mr-4"></i>
+                            Competências Pessoais
+                        </h3>
+                        <div class="space-y-8">
+                            <div>
+                                <div class="flex justify-between mb-3">
+                                    <span class="font-semibold text-gray-700 text-lg">Dedicação aos Estudos</span>
+                                    <span class="text-red-600 font-bold">95%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-4">
+                                    <div class="bg-red-600 h-4 rounded-full skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-3">
+                                    <span class="font-semibold text-gray-700 text-lg">Vontade de Aprender</span>
+                                    <span class="text-yellow-600 font-bold">100%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-4">
+                                    <div class="bg-yellow-600 h-4 rounded-full skill-progress" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-3">
+                                    <span class="font-semibold text-gray-700 text-lg">Resolução de Problemas</span>
+                                    <span class="text-indigo-600 font-bold">80%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-4">
+                                    <div class="bg-indigo-600 h-4 rounded-full skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-3">
+                                    <span class="font-semibold text-gray-700 text-lg">Trabalho em Equipe</span>
+                                    <span class="text-teal-600 font-bold">85%</span>
+                                </div>
+                                <div class="bg-gray-200 rounded-full h-4">
+                                    <div class="bg-teal-600 h-4 rounded-full skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Objetivos -->
+                <div class="mt-16 gradient-card rounded-3xl shadow-xl p-12 text-white text-center">
+                    <h3 class="text-4xl font-bold mb-8">Meus Objetivos</h3>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="bg-white bg-opacity-20 backdrop-blur-sm rounded-2xl p-8">
+                            <i class="fas fa-graduation-cap text-4xl mb-4"></i>
+                            <h4 class="text-xl font-bold mb-3">Concluir ADS</h4>
+                            <p class="opacity-90">Finalizar minha graduação com excelência</p>
+                        </div>
+                        <div class="bg-white bg-opacity-20 backdrop-blur-sm rounded-2xl p-8">
+                            <i class="fas fa-briefcase text-4xl mb-4"></i>
+                            <h4 class="text-xl font-bold mb-3">Primeira Oportunidade</h4>
+                            <p class="opacity-90">Conseguir minha primeira vaga como desenvolvedora</p>
+                        </div>
+                        <div class="bg-white bg-opacity-20 backdrop-blur-sm rounded-2xl p-8">
+                            <i class="fas fa-rocket text-4xl mb-4"></i>
+                            <h4 class="text-xl font-bold mb-3">Crescimento Contínuo</h4>
+                            <p class="opacity-90">Evoluir constantemente na carreira tech</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16 text-gradient">Projetos Acadêmicos</h2>
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-2xl shadow-lg p-8 card-hover">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-calculator text-2xl text-blue-600"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Calculadora Básica</h3>
+                        <p class="text-gray-600 mb-6">Primeiro projeto em lógica de programação. Calculadora simples com operações básicas.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Lógica</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Algoritmos</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-lg p-8 card-hover">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-list text-2xl text-green-600"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Sistema de Cadastro</h3>
+                        <p class="text-gray-600 mb-6">Projeto acadêmico para cadastro de usuários com validação de dados.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">Estruturas</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">Validação</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-lg p-8 card-hover">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-chart-bar text-2xl text-purple-600"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Análise de Dados</h3>
+                        <p class="text-gray-600 mb-6">Projeto de análise básica de dados para compreender conceitos fundamentais.</p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm">Dados</span>
+                            <span class="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full text-sm">Análise</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 text-center">
+                    <div class="bg-white rounded-2xl shadow-lg p-12 max-w-2xl mx-auto">
+                        <i class="fas fa-seedling text-6xl text-green-500 mb-6"></i>
+                        <h3 class="text-3xl font-bold text-gray-800 mb-4">Em Crescimento</h3>
+                        <p class="text-xl text-gray-600 leading-relaxed">
+                            Estou constantemente desenvolvendo novos projetos acadêmicos e pessoais. 
+                            Cada código escrito é um passo a mais na minha jornada como desenvolvedora!
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-24 gradient-bg text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center mb-16">Vamos Nos Conectar?</h2>
+            <div class="max-w-5xl mx-auto">
+                <div class="grid lg:grid-cols-2 gap-16">
+                    <div>
+                        <h3 class="text-3xl font-bold mb-8">Entre em Contato</h3>
+                        <p class="text-xl mb-10 opacity-90 leading-relaxed">
+                            Estou sempre aberta a novas oportunidades, networking e conversas sobre tecnologia. 
+                            Se você tem uma oportunidade de estágio, projeto colaborativo ou simplesmente quer 
+                            trocar ideias sobre desenvolvimento, ficarei muito feliz em conversar!
+                        </p>
+                        <div class="space-y-6">
+                            <div class="flex items-center text-lg">
+                                <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center mr-6">
+                                    <i class="fas fa-envelope text-xl"></i>
+                                </div>
+                                <span>thais.souza@email.com</span>
+                            </div>
+                            <div class="flex items-center text-lg">
+                                <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center mr-6">
+                                    <i class="fab fa-linkedin text-xl"></i>
+                                </div>
+                                <span>linkedin.com/in/thais-souza</span>
+                            </div>
+                            <div class="flex items-center text-lg">
+                                <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center mr-6">
+                                    <i class="fab fa-github text-xl"></i>
+                                </div>
+                                <span>github.com/thais-souza</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-3xl p-10">
+                        <form onsubmit="enviarMensagem(event)" class="space-y-8">
+                            <div>
+                                <label class="block text-lg font-semibold mb-3">Nome</label>
+                                <input type="text" required class="w-full px-6 py-4 rounded-xl bg-white bg-opacity-20 border border-white border-opacity-30 text-white placeholder-white placeholder-opacity-70 focus:outline-none focus:ring-2 focus:ring-white focus:ring-opacity-50 text-lg" placeholder="Seu nome completo">
+                            </div>
+                            <div>
+                                <label class="block text-lg font-semibold mb-3">Email</label>
+                                <input type="email" required class="w-full px-6 py-4 rounded-xl bg-white bg-opacity-20 border border-white border-opacity-30 text-white placeholder-white placeholder-opacity-70 focus:outline-none focus:ring-2 focus:ring-white focus:ring-opacity-50 text-lg" placeholder="seu@email.com">
+                            </div>
+                            <div>
+                                <label class="block text-lg font-semibold mb-3">Mensagem</label>
+                                <textarea required rows="5" class="w-full px-6 py-4 rounded-xl bg-white bg-opacity-20 border border-white border-opacity-30 text-white placeholder-white placeholder-opacity-70 focus:outline-none focus:ring-2 focus:ring-white focus:ring-opacity-50 resize-none text-lg" placeholder="Sua mensagem..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-white text-purple-600 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transition duration-300 shadow-lg">
+                                <i class="fas fa-paper-plane mr-2"></i>Enviar Mensagem
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="mb-6">
+                <h3 class="text-2xl font-bold mb-2">Thais Souza</h3>
+                <p class="text-gray-400">Futura Desenvolvedora de Sistemas</p>
+            </div>
+            <p class="text-gray-400">&copy; 2024 Thais Souza - Portfólio. Construído com dedicação e paixão por tecnologia.</p>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            element.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function enviarMensagem(event) {
+            event.preventDefault();
+            
+            const button = event.target.querySelector('button[type="submit"]');
+            const originalText = button.innerHTML;
+            
+            button.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Enviando...';
+            button.disabled = true;
+            
+            setTimeout(() => {
+                button.innerHTML = '<i class="fas fa-check mr-2"></i>Mensagem Enviada!';
+                button.classList.add('bg-green-500');
+                
+                setTimeout(() => {
+                    button.innerHTML = originalText;
+                    button.disabled = false;
+                    button.classList.remove('bg-green-500');
+                    event.target.reset();
+                }, 3000);
+            }, 2000);
+        }
+
+        // Animação das barras de progresso
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const skillBars = entry.target.querySelectorAll('.skill-progress');
+                    skillBars.forEach(bar => {
+                        bar.style.width = bar.style.width;
+                    });
+                }
+            });
+        }, observerOptions);
+
+        const skillsSection = document.getElementById('habilidades');
+        if (skillsSection) {
+            observer.observe(skillsSection);
+        }
+
+        // Efeito de parallax suave no header
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const header = document.querySelector('header');
+            if (header) {
+                header.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+
+        // Animação de entrada dos cards
+        const cardObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.card-hover').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'all 0.6s ease';
+            cardObserver.observe(card);
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'983df9cdd5401595',t:'MTc1ODY3MTc1Ni4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
